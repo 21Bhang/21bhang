@@ -1,7 +1,7 @@
 # Hi there, I'm Bhang 👋
 
-### **Backend & Distributed Systems Engineer**
-I build mission-critical financial systems designed for high 
+#### **Data Scientist, Data Engineer, and Backend Distributed Systems Engineer**
+<!-- I build mission-critical financial systems designed for high 
 reliability in high-friction environments—from informal sector 
 payroll processing to non-custodial Bitcoin infrastructure.
 
@@ -22,9 +22,9 @@ payroll processing to non-custodial Bitcoin infrastructure.
   transactional idempotency to move millions of satoshis seamlessly 
   between crypto and local currencies—without duplicates, lost state, 
   or dropped transactions, even under volatile hyperinflationary 
-  conditions.
+  conditions. -->
 
----
+<!-- ---
 
 ### 🛠 Tech & Tools
 
@@ -36,9 +36,9 @@ payroll processing to non-custodial Bitcoin infrastructure.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) -->
 
-**Databases & Storage**  
+<!-- **Databases & Storage**  
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -47,7 +47,7 @@ payroll processing to non-custodial Bitcoin infrastructure.
 **Domain Focus**  
 Payment Rails • Non-Custodial Infrastructure
 Idempotency & Transactional Integrity
-Mobile Money APIs • Lightning Network
+Mobile Money APIs • Lightning Network -->
 
 ---
 
