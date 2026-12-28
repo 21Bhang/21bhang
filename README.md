@@ -55,4 +55,3 @@ Mobile Money APIs • Lightning Network -->
 
 * 📧 **Email:** [uhuribhang211@gmail.com](mailto:uhuribhang211@gmail.com)
 * 💼 **LinkedIn:** [linkedin.com/in/wuorbhang](https://www.linkedin.com/in/wuorbhang)
-* 🐙 **GitHub:** [github.com/21Bhang](https://github.com/21Bhang)
