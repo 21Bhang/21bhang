@@ -1,20 +1,6 @@
 # Hi there, I'm Bhang 👋
 
-## Data Scientist, Data Engineer, and Backend Distributed Systems Engineer
-
----
-
-### 📬 Let's Connect
-
-- 📧 **Email:** [uhuribhang211@gmail.com][email]
-- 💼 **LinkedIn:** [linkedin.com/in/wuorbhang][linkedin]
-
-[email]: mailto:uhuribhang211@gmail.com
-[linkedin]: https://www.linkedin.com/in/wuorbhang
-
-<!-- # Hi there, I'm Bhang 👋
-
-#### **Data Scientist, Data Engineer, and Backend Distributed Systems Engineer** -->
+## **Data Scientist, Data Engineer, and Backend Distributed Systems Engineer**
 <!-- I build mission-critical financial systems designed for high 
 reliability in high-friction environments—from informal sector 
 payroll processing to non-custodial Bitcoin infrastructure.
@@ -50,7 +36,8 @@ payroll processing to non-custodial Bitcoin infrastructure.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) -->
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+-->
 
 <!-- **Databases & Storage**  
 
@@ -62,10 +49,10 @@ payroll processing to non-custodial Bitcoin infrastructure.
 Payment Rails • Non-Custodial Infrastructure
 Idempotency & Transactional Integrity
 Mobile Money APIs • Lightning Network -->
-<!-- 
+
 ---
 
 ### 📬 Let's Connect
 
 * 📧 **Email:** [uhuribhang211@gmail.com](mailto:uhuribhang211@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com/in/wuorbhang](https://www.linkedin.com/in/wuorbhang) -->
+* 💼 **LinkedIn:** [linkedin.com/in/wuorbhang](https://www.linkedin.com/in/wuorbhang)
